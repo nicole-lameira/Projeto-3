@@ -2,7 +2,7 @@
 <html lang="pt">
 <head>
   <meta charset="UTF-8">
-  <title>Projeto_3</title>
+  <title>Projeto-3</title>
 </head>
 <body>
 
@@ -11,7 +11,10 @@
 	
 	nota=Number(prompt("Nota do teste:"));
 	
-	if(nota>=18)
+	if(nota<0 || nota>20)
+	    {alert("Nota Inválida");
+	}
+	else if(nota>=18)
 		{alert("Muito Bom");
 	}
 	else if(nota>=14 && nota<18)
