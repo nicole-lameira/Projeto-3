@@ -7,19 +7,18 @@
 <body>
 
   <script>
-	//Declaração das variáveis respetivas ao ciclo e à nota
+	// Declaração das variáveis respetivas ao ciclo e à nota
     let repetir;
 	let nota;
 	// Ciclo do...while para permitir ao utilizador introduzir um novo valor(não relacionado com o que pretendemos ensinar)
 	do{
 		nota=Number(prompt("Nota do teste:"));
-		//Validação dos dados introduzidos não permitindo que o utilizador insira algo diferente dos números no intervalo de 0 a 20
+		// Validação dos dados introduzidos não permitindo que o utilizador insira algo diferente dos números no intervalo de 0 a 20
 		if(isNaN(nota))
 			{alert("Por favor insira um número!")
 		}
 		else if(nota < 0 || nota > 20)
 			{alert("Por favor insira um valor entre 0 e 20");
-			 
 		}
 		else if(nota >= 18)
 			{alert("Teve Muito Bom");
