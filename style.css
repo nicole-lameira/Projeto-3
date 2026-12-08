@@ -1,11 +1,17 @@
 .intro {
-  background-color: £eaf2f8;
+  background-color: #eaf2f8;
   font-family: Arial, sans-serif;
   align-items: center;
 }
 
-.foto {
+.foto img {
   height auto;
   border-radius: 15px;
   display: inline-block;
+}
+
+.foto {
+  text.allign: center;
+  margin-top: 30px;
+  margin-bottom: 30px;
 }
