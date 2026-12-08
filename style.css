@@ -1,5 +1,4 @@
 .intro {
-  background-color: #f0f8ff;
   font-family: Arial, sans-serif;
   align-items: center;
 }
@@ -14,4 +13,8 @@
   text-allign: center;
   margin-top: 30px;
   margin-bottom: 30px;
+}
+
+body {
+  background-color: #f0f8ff;
 }
