@@ -5,13 +5,13 @@
 }
 
 .foto img {
-  height auto;
+  height: auto;
   border-radius: 15px;
   display: inline-block;
 }
 
 .foto {
-  text.allign: center;
+  text-allign: center;
   margin-top: 30px;
   margin-bottom: 30px;
 }
