@@ -1,6 +1,7 @@
 .intro {
   font-family: Arial, sans-serif;
-  align-items: center;
+  text-align: center;
+  padding: 20px;
 }
 
 .foto img {
@@ -10,7 +11,7 @@
 }
 
 .foto {
-  text-allign: center;
+  text-align: center;
   margin-top: 30px;
   margin-bottom: 30px;
 }
