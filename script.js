@@ -15,10 +15,10 @@
 		else if(nota >= 18)
 			{alert("Teve Muito Bom");
 		}
-		else if(nota >= 14 && nota < 18)
+		else if(nota >= 14)
 			{alert("Teve Bom");
 		}
-		else if(nota >= 10 && nota < 14)
+		else if(nota >= 10)
 			{alert("Teve Suficiente");
 		}
 		else
