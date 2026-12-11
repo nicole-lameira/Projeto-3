@@ -27,4 +27,3 @@
 		// Pergunta feita ao utilizador para determinar se o programa volta a perguntar a nota obtida
 		repetir=confirm("Deseja inserir um novo valor?")
 	} while (repetir);
-
